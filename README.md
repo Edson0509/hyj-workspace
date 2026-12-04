@@ -7,8 +7,9 @@
 
 ## 当前沉淀内容
 
-### 设计与方案
+### 设计与落地方案
 - [大型网管系统自驱动 Agent 知识与技能体系设计](docs/architecture-and-design.md) — 涵盖三层资产模型、百级微服务四层检索设计、自驱动探索-验证-沉淀闭环及落地路线图。
+- [Multica 网管知识探索小队落地方案](docs/multica-squad-setup.md) — 基于 Multica Squads / Workflows / Runtimes / Autopilots 的 4 人小队配置、完整角色 Prompt、6 列看板流转规则与首日启动 Checklist。
 
 ### 标准资产模板（Phase 1 起步用）
 - [微服务实体档案模板](templates/service-card.template.md) — `knowledge/services/` 卡片规范（含反向索引 YAML 元数据）。
