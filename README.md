@@ -2,7 +2,16 @@
 
 > 垃圾车间——也是灵感与实验的起点。
 
-所有的好点子，最开始都像一堆散落的零件。
+所有的好点子，最开始都像一堆散落的零件。  
 别怕试错，先跑起来再说；把奇思妙想丢进来，总有一天能拼出点有意思的东西。
 
-*这是一份用于测试的初始 README。*
+## 当前沉淀内容
+
+### 设计与方案
+- [大型网管系统自驱动 Agent 知识与技能体系设计](docs/architecture-and-design.md) — 涵盖三层资产模型、百级微服务四层检索设计、自驱动探索-验证-沉淀闭环及落地路线图。
+
+### 标准资产模板（Phase 1 起步用）
+- [微服务实体档案模板](templates/service-card.template.md) — `knowledge/services/` 卡片规范（含反向索引 YAML 元数据）。
+- [操作技能模板](templates/skill.template.md) — `skills/<name>/SKILL.md` 规范（SOP + 确定性脚本）。
+- [故障模式模板](templates/troubleshooting.template.md) — `knowledge/troubleshooting/` 规范（报错特征 -> 代码根因）。
+- [探索与验证证据模板](templates/evidence.template.md) — `evidence/` 实证留痕规范。
